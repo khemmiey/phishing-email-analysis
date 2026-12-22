@@ -7,7 +7,7 @@ A SOC-style investigation of a phishing email: header analysis, URL and attachme
 **Verdict:** Phishing, confidence: High
 **Sample source:** [Phishing Pot](https://github.com/rf-peixoto/phishing_pot), file `email/sample-10196.eml`
 
-## Summary
+
 
 ## Summary
 
