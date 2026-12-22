@@ -1,0 +1,32 @@
+ # Header
+Subject: Someone tried to Iog in To Your Account, User lD : phishing@pot
+Date: Mon, 05 Jun 2023 23:15:45 +0000
+From: "Facebook" <>
+Reply-To: solutionteam-recognizd[@]hotmail[.]com
+Return-Path: bounce[@]iustozncau[.]co[.]uk
+To: phishing@pot (corpus placeholder, not a real person)
+
+Authentication-Results: spf=none (sender IP is 89.144.9.91)
+  smtp.mailfrom=iustozncau[.]co[.]uk; dkim=none (message not signed)
+  header.d=none;dmarc=none action=none header.from=;
+Received-SPF: None (protection.outlook.com: iustozncau[.]co[.]uk
+  does not designate permitted sender hosts)
+Received: from iustozncau[.]co[.]uk (89.144.9.91) by
+  DB5EUR02FT040.mail.protection.outlook.com ... Mon, 5 Jun 2023 23:15:56 +0000
+  
+ # Body text
+ Hi phishing@pot, Someone tried to log in to your account !
+ A user just logged into your Facebook account from a new device Samsung S21. We are sending you this email to verify it's really you.
+ "Report the user"
+ "Yes, me,"
+ "unsubscribe"
+ 
+ # Links
+ [Facebook logo/name] -> https://www.facebook[.]com/n/?... (real Facebook URL, included to look genuine)
+[Report the user]    -> mailto:solutionteam-recognizd[@]hotmail[.]com?subject=Send+Statement
+[Yes, me]             -> mailto:solutionteam-recognizd[@]hotmail[.]com?subject=Yes+me
+[unsubscribe]         -> mailto:solutionteam-recognizd[@]hotmail[.]com?subject=Unsubscribe+me!
+
+## Hidden tracking pixel
+
+hxxp://thebandalisty[.]com/track/o34385Ckfwe224485...KwPE176

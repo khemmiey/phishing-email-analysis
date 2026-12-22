@@ -1,0 +1,7 @@
+TYPE,INDICATOR,CONTEXT,SOURCE
+Email-address,solutionteam-recognizd@hotmail.com,Reply-To and all mailto buttons,headers/body
+domain,iustozncau.co.uk,"sending domain, no SPF/DKIM, DGA pattern",headers
+ip,89.144.9.91,originating sending IP,headers
+domain,thebandalisty.com,"hosts hidden tracking pixel, 10/92 malicious",body
+url,http(:)//thebandalisty.com/track/o34385Ckfwe224485...KwPE176,hidden 1x1 tracking image,body
+subject pattern,"""Someone tried to Iog in To Your Account, User lD""",look alike characters (I/l) for filter evasion,headers
